@@ -1,0 +1,25 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: TextField</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.TextField, { label: 'Patient name', placeholder: 'First and last name' }),
+    h(L.TextField, { label: 'Find a referral', icon: 'search', placeholder: 'Name or referral number' }),
+    h(L.TextField, { label: 'Medicare number', defaultValue: '2123 45670 1', hint: 'The 10 digits on the front of the card' }),
+    h(L.TextField, { label: 'Date of birth', defaultValue: '31/02/1980', error: 'That date does not exist' }),
+    h(L.TextField, { label: 'Reason for referral', multiline: true, placeholder: 'What should the clinic know?' })
+  ));
+</script>
+</body>
+</html>

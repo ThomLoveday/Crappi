@@ -1,0 +1,22 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: NavBar</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 800 } },
+      h(L.NavBar, { brand: 'Referrals', items: ['Inbox', 'Sent', 'Drafts', 'Reports'], active: 'Inbox', actions: [h(L.Button, { key: 's', size: 'sm', icon: 'search', variant: 'ghost', 'aria-label': 'Search' }), h(L.Button, { key: 'b', size: 'sm', icon: 'bell', variant: 'ghost', 'aria-label': 'Notifications' }), h(L.Button, { key: 'n', size: 'sm', variant: 'primary' }, 'New referral'), h(L.Avatar, { key: 'a', size: 34, initials: 'JL' })] }))
+  ));
+</script>
+</body>
+</html>

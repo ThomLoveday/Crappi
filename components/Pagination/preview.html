@@ -1,0 +1,14 @@
+<!-- @dsCard group="Lists" height=80 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 700 } }, h(L.Pagination, { defaultPage: 6, pageCount: 12, total: 118, pageSize: 10, itemLabel: 'patients' }))
+  ));
+</script>
+</body>
+</html>

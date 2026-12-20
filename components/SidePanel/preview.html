@@ -1,0 +1,22 @@
+<!-- @dsCard group="Overlays" height=520 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.SidePanel, { eyebrow: 'Referral R-2048', title: 'Mia Nguyen', width: 440, onClose: function () {},
+      actions: [h(L.Button, { key: 'd', variant: 'ghost' }, 'Decline'), h(L.Button, { key: 't', variant: 'primary' }, 'Triage')] },
+      h(L.Details, { items: [
+        { label: 'Referred by', value: 'Dr Patel, Parramatta Medical' },
+        { label: 'Received', value: '2 Dec, 9:14am' },
+        { label: 'Specialty', value: 'Cardiology' },
+        { label: 'Urgency', value: h(L.Tag, { variant: 'solid' }, 'Urgent') },
+        { label: 'Interpreter', value: '' }
+      ] }))
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+
+<meta charset="utf-8">
+<title>Crappi: Cover</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--font-hand); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .deep { fill: var(--line-strong); }
+  .grey { fill: var(--fill-200); }
+  .soft { fill: var(--fill-300); }
+  .page { fill: var(--surface); stroke: var(--line-strong); stroke-width: 1.5; }
+  .blk { rx: var(--radius-md); }
+  .rough { filter: url(#cv-rough); }
+  .x { stroke: var(--line); stroke-width: 1.25; fill: none; stroke-linecap: round; }
+  .sq { stroke: var(--ink-faint); stroke-width: 2; fill: none; stroke-linecap: round; }
+  .sq-head { stroke: var(--line-strong); stroke-width: 4; fill: none; stroke-linecap: round; }
+  .cut { stroke: var(--paper); stroke-width: 2; fill: none; stroke-linecap: round; }
+  .words { position: absolute; left: var(--space-6); bottom: var(--space-6); max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-hand); font-weight: 400; font-size: 120px; line-height: .95; letter-spacing: -.01em; color: var(--ink); }
+  .tag { margin: var(--space-2) 0 0 4px; font-family: var(--font-hand); font-size: 18px; line-height: 22px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      graphite (line-strong) 128x232 slab bled off the top (the one "solid" the system allows) · fill-200 184x144 placeholder · surface 136x216 page outlined in line-strong, bled off the right · fill-300 96x32 shadow chip; about 35% of 960x288
+  arrangement one tall ink slab with satellites, bottoms on one line space-6 above the edge, space-4 gutters
+  pattern     the literal motif: the image-placeholder cross and squiggled text lines, because the README says "real words, fake pictures"; squiggles cut into the slab in paper
+  scales      sides in space-2 multiples; gutters space-4; squiggle pitch space-4; corners radius-md; everything through the same pencil filter as the components
+-->
+<defs>
+<filter id="cv-rough" x="-5%" y="-5%" width="110%" height="110%">
+<feOffset in="SourceGraphic" dx="0" dy="0" result="b"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="8" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.6 0 0 0 0.62" result="m"/>
+<feComposite in="b" in2="m" operator="in"/>
+</filter>
+</defs>
+<g class="rough">
+<rect class="deep blk" x="16" y="-24" width="128" height="280" rx="10"/>
+<path class="cut" d="M40 176 Q60 172 80 176 T120 175"/>
+<path class="cut" d="M40 200 Q60 196 80 200 T112 199"/>
+<path class="cut" d="M40 224 Q56 220 72 224 T92 223"/>
+<rect class="grey blk" x="160" y="48" width="184" height="144" rx="10"/>
+<path class="x" d="M172 60 L332 180"/>
+<path class="x" d="M332 60 L172 180"/>
+<rect class="soft blk" x="160" y="208" width="96" height="48" rx="10"/>
+<rect class="page blk" x="360" y="24" width="136" height="232" rx="10"/>
+<path class="sq-head" d="M378 56 Q398 52 418 56 T452 55"/>
+<path class="sq" d="M378 88 Q398 84 418 88 T458 87 T490 88"/>
+<path class="sq" d="M378 104 Q398 100 418 104 T458 103 T490 104"/>
+<path class="sq" d="M378 120 Q398 116 418 120 T450 119"/>
+<path class="sq" d="M378 152 Q398 148 418 152 T458 151 T490 152"/>
+<path class="sq" d="M378 168 Q398 164 418 168 T440 167"/>
+<rect class="deep blk" x="378" y="208" width="88" height="32" rx="10"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Crappi</h1>
+<p class="tag">Greyscale and hand-drawn, so the flow gets the feedback.</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* Crappi design system: tokens and fonts. MIT licence (see LICENSE); Crappi Hand is under the SIL OFL (fonts/OFL.txt).
+   Load this first, then components/bundle.css. Generated from tokens.json. */
+@font-face {
+  font-family: 'Crappi Hand';
+  src: url('fonts/CrappiHand-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+[data-theme="paper"] {
+  --paper: #f7f7f5;
+  --surface: #ffffff;
+  --fill-100: #eeeeeb;
+  --fill-200: #e0e0dc;
+  --fill-300: #c8c8c3;
+  --note: #e6e6e0;
+  --line: #85857f;
+  --line-strong: #4a4a47;
+  --ink: #222220;
+  --ink-muted: #5c5c58;
+  --ink-faint: var(--line);
+  --on-ink: #ffffff;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-round: 999px;
+  --shadow-sketch: 4px 5px 0 0 #c8c8c3;
+  --stroke-hair: 1px;
+  --stroke-thin: 1px;
+  --stroke: 1.5px;
+  --stroke-bold: 2px;
+  --font-hand: "Crappi Hand", "Patrick Hand", "Comic Neue", "Segoe Print", cursive;
+  --font-note: Caveat, "Crappi Hand", cursive;
+}

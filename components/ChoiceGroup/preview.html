@@ -1,0 +1,23 @@
+<!-- @dsCard group="Forms" height=560 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  var col = { display: 'flex', flexDirection: 'column', gap: 'var(--space-4)', width: 360 };
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: col },
+      h(L.TextField, { label: 'Patient name', defaultValue: 'Mia Nguyen' }),
+      h(L.Select, { label: 'Clinic', defaultValue: 'Westmead', options: ['Westmead', 'Blacktown', 'Mount Druitt'] }),
+      h(L.ChoiceGroup, { label: 'How should we contact the patient?', type: 'radio', defaultValue: 'Phone', options: ['Phone', 'Email', 'Post'] }),
+      h(L.ChoiceGroup, { label: 'What support is needed?', hint: 'Select all that apply', defaultValue: ['Interpreter'], options: ['Interpreter', 'Wheelchair access', 'Carer attending'] })),
+    h('div', { style: col },
+      h(L.ChoiceGroup, { label: 'Referral type', type: 'radio', inline: true, options: ['New', 'Follow-up', 'Transfer'] }),
+      h(L.ChoiceGroup, { label: 'Consent', error: 'Consent is needed before sending', options: ['Patient consents to share records'] }),
+      h(L.Select, { label: 'Urgency', placeholder: 'Choose urgency', error: 'Choose how urgent this is', options: ['Within 7 days', 'Within 30 days', 'Routine'] }))
+  ));
+</script>
+</body>
+</html>

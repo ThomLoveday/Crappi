@@ -1,0 +1,16 @@
+<!-- @dsCard group="Review" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Arrow, { length: 140, label: 'then' }),
+    h(L.Arrow, { direction: 'down', length: 90 }),
+    h(L.Arrow, { direction: 'left', length: 100, dashed: true, label: 'if declined' })
+  ));
+</script>
+</body>
+</html>

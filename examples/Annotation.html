@@ -1,0 +1,23 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: Annotation</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Annotation, { n: 1 }, 'Does triage need to happen before this step?'),
+    h(L.Annotation, { tilt: 'right', width: 220 }, 'Real wording from the current paper form'),
+    h(L.Annotation, { tilt: 'none' }, 'Open question: who owns this?')
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!-- @dsCard group="Content" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 320, display: 'flex', flexDirection: 'column', gap: 16 } },
+      h(L.TextLines, { heading: true, lines: 1, widths: [55] }),
+      h(L.TextLines, { lines: 4 })),
+    h('div', { style: { width: 200 } }, h(L.TextLines, { lines: 3, seed: 2 }))
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!-- @dsCard group="Content" height=330 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 400 } }, h(L.EmptyState, { icon: 'search', title: 'No referrals match', message: 'Try a different name or referral number, or clear the filters.',
+      actions: h(L.Button, { size: 'sm' }, 'Clear filters') })),
+    h('div', { style: { width: 400 } }, h(L.EmptyState, { icon: 'file', title: 'No referrals yet', message: 'New referrals from GPs will appear here for triage.',
+      actions: h(L.Button, { variant: 'primary', icon: 'plus' }, 'Add a referral') }))
+  ));
+</script>
+</body>
+</html>

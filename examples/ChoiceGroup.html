@@ -1,0 +1,30 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: ChoiceGroup</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  var col = { display: 'flex', flexDirection: 'column', gap: 'var(--space-4)', width: 360 };
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: col },
+      h(L.TextField, { label: 'Patient name', defaultValue: 'Mia Nguyen' }),
+      h(L.Select, { label: 'Clinic', defaultValue: 'Westmead', options: ['Westmead', 'Blacktown', 'Mount Druitt'] }),
+      h(L.ChoiceGroup, { label: 'How should we contact the patient?', type: 'radio', defaultValue: 'Phone', options: ['Phone', 'Email', 'Post'] }),
+      h(L.ChoiceGroup, { label: 'What support is needed?', hint: 'Select all that apply', defaultValue: ['Interpreter'], options: ['Interpreter', 'Wheelchair access', 'Carer attending'] })),
+    h('div', { style: col },
+      h(L.ChoiceGroup, { label: 'Referral type', type: 'radio', inline: true, options: ['New', 'Follow-up', 'Transfer'] }),
+      h(L.ChoiceGroup, { label: 'Consent', error: 'Consent is needed before sending', options: ['Patient consents to share records'] }),
+      h(L.Select, { label: 'Urgency', placeholder: 'Choose urgency', error: 'Choose how urgent this is', options: ['Within 7 days', 'Within 30 days', 'Routine'] }))
+  ));
+</script>
+</body>
+</html>

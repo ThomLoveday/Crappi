@@ -1,0 +1,23 @@
+<!-- @dsCard group="Layout" height=500 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.SideNav, { brand: 'Referrals', active: 'Referrals', height: 460, sections: [
+        { items: [{ label: 'Dashboard', icon: 'home' }, { label: 'Referrals', icon: 'file', count: 12 }, { label: 'Patients', icon: 'users' }, { label: 'Calendar', icon: 'calendar' }] },
+        { title: 'Admin', items: [{ label: 'Reports', icon: 'filter' }, { label: 'Settings', icon: 'settings' }] }
+      ],
+      footer: [h(L.Avatar, { key: 'a', size: 34, initials: 'JL' }), h('span', { key: 'n' }, 'Jo Lee')] }),
+    h(L.SideNav, { brand: 'Referrals', active: 'Referrals', collapsed: true, ariaLabel: 'Main, collapsed', height: 460, sections: [
+        { items: [{ label: 'Dashboard', icon: 'home' }, { label: 'Referrals', icon: 'file', count: 12 }, { label: 'Patients', icon: 'users' }, { label: 'Calendar', icon: 'calendar' }] },
+        { title: 'Admin', items: [{ label: 'Reports', icon: 'filter' }, { label: 'Settings', icon: 'settings' }] }
+      ],
+      footer: h(L.Avatar, { size: 34, initials: 'JL' }) })
+  ));
+</script>
+</body>
+</html>

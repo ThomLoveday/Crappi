@@ -1,0 +1,19 @@
+<!-- @dsCard group="Content" height=280 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 380 } }, h(L.Details, { items: [
+      { label: 'Patient', value: 'Mia Nguyen' }, { label: 'Date of birth', value: '14/03/1991' },
+      { label: 'Medicare', value: '2123 45670 1' }, { label: 'Interpreter', value: '' } ] })),
+    h('div', { style: { width: 420 } }, h(L.Details, { columns: 2, items: [
+      { label: 'Referred by', value: 'Dr Patel' }, { label: 'Received', value: '2 Dec' },
+      { label: 'Specialty', value: 'Cardiology' }, { label: 'Urgency', value: 'Routine' } ] }))
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Navigation" height=110 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 800 } },
+      h(L.NavBar, { brand: 'Referrals', items: ['Inbox', 'Sent', 'Drafts', 'Reports'], active: 'Inbox', actions: [h(L.Button, { key: 's', size: 'sm', icon: 'search', variant: 'ghost', 'aria-label': 'Search' }), h(L.Button, { key: 'b', size: 'sm', icon: 'bell', variant: 'ghost', 'aria-label': 'Notifications' }), h(L.Button, { key: 'n', size: 'sm', variant: 'primary' }, 'New referral'), h(L.Avatar, { key: 'a', size: 34, initials: 'JL' })] }))
+  ));
+</script>
+</body>
+</html>

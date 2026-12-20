@@ -1,0 +1,26 @@
+<!-- @dsCard group="Lists" height=360 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 820 } },
+      h(L.Table, {
+        selectable: true, defaultSelectedRows: [1],
+        columns: [{ label: 'Patient', sortable: true }, { label: 'Referred by', sortable: true }, { label: 'Received', sortable: true }, 'Status'],
+        sort: { column: 'Received', direction: 'descending' },
+        rowActions: [{ label: 'Open', icon: 'view' }, { label: 'Assign', icon: 'user' }, { divider: true }, { label: 'Decline', icon: 'close' }],
+        rows: [
+          ['Mia Nguyen', 'Dr Patel', '4 Dec', h(L.Tag, { key: 't' }, 'Triaged')],
+          ['Sam Walker', 'Dr Osei', '3 Dec', h(L.Tag, { key: 't', variant: 'solid' }, 'Urgent')],
+          ['Ava Rossi', 'Dr Patel', '2 Dec', h(L.Tag, { key: 't', variant: 'outline' }, 'New')]
+        ],
+        pagination: { page: 1, pageCount: 5, total: 48, pageSize: 10, itemLabel: 'referrals' }
+      }))
+  ));
+</script>
+</body>
+</html>

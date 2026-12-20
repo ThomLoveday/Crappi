@@ -1,0 +1,24 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: ActionMenu</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.ActionMenu, { label: 'Export', items: [{ label: 'Download CSV', icon: 'download' }, { label: 'Print list', icon: 'file' }] }),
+    h('div', { style: { marginLeft: 120 } }, h(L.ActionMenu, { ariaLabel: 'Actions for Mia Nguyen', defaultOpen: true, items: [
+      { label: 'Open', icon: 'view' }, { label: 'Assign to me', icon: 'user' }, { label: 'Add a note', icon: 'edit' }, { label: 'Not available yet', disabled: true },
+      { divider: true }, { label: 'Decline referral', icon: 'close' } ] }))
+  ));
+</script>
+</body>
+</html>

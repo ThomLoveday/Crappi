@@ -1,0 +1,18 @@
+<!-- @dsCard group="Lists" height=170 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 912, display: 'flex', flexDirection: 'column', gap: 20 } },
+      h(L.FilterBar, { searchPlaceholder: 'Search referrals', searchLabel: 'Search referrals',
+        filters: [{ label: 'Status', value: 'New' }, { label: 'Specialty' }],
+        actions: h(L.Button, { size: 'sm', variant: 'primary', icon: 'plus' }, 'New referral') }),
+      h(L.FilterBar, { selectedCount: 3, bulkActions: [h(L.Button, { key: 'a', size: 'sm' }, 'Assign'), h(L.Button, { key: 't', size: 'sm' }, 'Mark triaged'), h(L.Button, { key: 'x', size: 'sm', icon: 'download' }, 'Export')] }))
+  ));
+</script>
+</body>
+</html>

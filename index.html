@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en-AU" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crappi: a hand-drawn design system for prototypes that are meant to be argued with</title>
+<meta name="description" content="Crappi is a free, greyscale, hand-drawn design system for co-design sessions, workflow walk-throughs and early usability testing.">
+<link rel="stylesheet" href="crappi.css">
+<style>
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-hand); font-size: 20px; line-height: 1.45; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
+  .hero { width: 100%; max-width: 960px; height: 288px; border: 0; display: block; margin: 0 0 24px; }
+  h1 { font-size: 48px; margin: 0 0 8px; font-weight: 400; }
+  h2 { font-size: 32px; font-weight: 400; margin: 48px 0 16px; border-bottom: 2px solid var(--line); padding-bottom: 4px; }
+  h3 { font-size: 24px; font-weight: 400; margin: 0 0 4px; }
+  p { margin: 0 0 12px; max-width: 70ch; }
+  a { color: var(--ink); }
+  a:focus-visible { outline: 2px dashed var(--ink); outline-offset: 4px; }
+  .lead { font-size: 24px; }
+  .card { margin: 0 0 32px; }
+  .card iframe { width: 100%; border: 1px solid var(--line); background: var(--paper); display: block; margin: 8px 0; }
+  .links { font-size: 18px; color: var(--ink-muted); }
+  .start { background: var(--surface); border: 2px solid var(--line-strong); padding: 16px 20px; margin: 24px 0; }
+  pre { font-size: 15px; overflow-x: auto; background: var(--fill-100); padding: 12px; }
+  footer { margin-top: 64px; font-size: 18px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<main>
+  <iframe class="hero" src="examples/Cover.html" title="Crappi cover" scrolling="no"></iframe>
+  <h1>Crappi</h1>
+  <p class="lead">A greyscale, hand-drawn design system for prototypes that are meant to be argued with.</p>
+  <p>It exists so that clients and stakeholders talk about the workflow and the content, not the colours, the logo or the pixel polish. Use it for discovery and co-design sessions, workflow walk-throughs and early usability testing.</p>
+  <p>Free to use however you like, under the MIT licence. The handwriting font, <a href="https://github.com/ThomLoveday/crappi-hand">Crappi Hand</a>, is under the SIL Open Font License.</p>
+  <div class="start">
+    <h3>Get started</h3>
+    <p><a href="https://github.com/ThomLoveday/crappi/releases/latest">Download Crappi</a> or browse the files <a href="https://github.com/ThomLoveday/crappi">on GitHub</a>. Then add this to any HTML page:</p>
+    <pre>&lt;html data-theme="paper"&gt;
+&lt;link rel="stylesheet" href="crappi.css"&gt;
+&lt;link rel="stylesheet" href="components/bundle.css"&gt;
+&lt;script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"&gt;&lt;/script&gt;
+&lt;script src="components/bundle.js"&gt;&lt;/script&gt;</pre>
+    <p>Every component is on <code>window.Crappi</code>. Each example below is a complete page you can copy from.</p>
+  </div>
+  <section>
+    <h2>Actions</h2>
+    <article class="card">
+      <h3>ActionMenu</h3>
+      <p>A button that opens a short list of actions: the &quot;…&quot; on a table row, or a labelled menu such as &quot;Export&quot;.</p>
+      <iframe src="examples/ActionMenu.html" title="ActionMenu example" loading="lazy" style="height:354px"></iframe>
+      <p class="links"><a href="examples/ActionMenu.html">Open the example</a> · <a href="components/ActionMenu/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Button</h3>
+      <p>A hand-drawn button for the one or two actions a screen asks the person to take.</p>
+      <iframe src="examples/Button.html" title="Button example" loading="lazy" style="height:174px"></iframe>
+      <p class="links"><a href="examples/Button.html">Open the example</a> · <a href="components/Button/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Forms</h2>
+    <article class="card">
+      <h3>Choice</h3>
+      <p>A single pencil checkbox (`type=&quot;checkbox&quot;`, the default) or radio (`type=&quot;radio&quot;`) with its label.</p>
+      <iframe src="examples/Choice.html" title="Choice example" loading="lazy" style="height:164px"></iframe>
+      <p class="links"><a href="examples/Choice.html">Open the example</a> · <a href="components/Choice/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>ChoiceGroup</h3>
+      <p>A checkbox or radio question laid out exactly like a TextField or Select: the question as a label above, the answers below, then a hint or error line.</p>
+      <iframe src="examples/ChoiceGroup.html" title="ChoiceGroup example" loading="lazy" style="height:584px"></iframe>
+      <p class="links"><a href="examples/ChoiceGroup.html">Open the example</a> · <a href="components/ChoiceGroup/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Select</h3>
+      <p>A hand-drawn dropdown that opens the browser&#x27;s native list, so it works in clickable prototypes.</p>
+      <iframe src="examples/Select.html" title="Select example" loading="lazy" style="height:154px"></iframe>
+      <p class="links"><a href="examples/Select.html">Open the example</a> · <a href="components/Select/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>TextField</h3>
+      <p>A labelled, hand-drawn input for anything the person types, with an optional hint or error line.</p>
+      <iframe src="examples/TextField.html" title="TextField example" loading="lazy" style="height:344px"></iframe>
+      <p class="links"><a href="examples/TextField.html">Open the example</a> · <a href="components/TextField/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Layout</h2>
+    <article class="card">
+      <h3>BrowserFrame</h3>
+      <p>A sketched browser window (three dots and an address bar) to put a screen in, so clients read it as a web page straight away.</p>
+      <iframe src="examples/BrowserFrame.html" title="BrowserFrame example" loading="lazy" style="height:584px"></iframe>
+      <p class="links"><a href="examples/BrowserFrame.html">Open the example</a> · <a href="components/BrowserFrame/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Card</h3>
+      <p>A hand-drawn box that groups one thing: a record, a summary, a choice, a step.</p>
+      <iframe src="examples/Card.html" title="Card example" loading="lazy" style="height:254px"></iframe>
+      <p class="links"><a href="examples/Card.html">Open the example</a> · <a href="components/Card/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>PageHeader</h3>
+      <p>The band at the top of a screen: breadcrumbs, the page title with optional status tags, a one-line description, and the page&#x27;s main actions on the right, finished with a pencil rule.</p>
+      <iframe src="examples/PageHeader.html" title="PageHeader example" loading="lazy" style="height:224px"></iframe>
+      <p class="links"><a href="examples/PageHeader.html">Open the example</a> · <a href="components/PageHeader/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>SideNav</h3>
+      <p>The left-hand menu of a B2B tool: the product&#x27;s working name, its main areas grouped into sections, and the signed-in person at the bottom.</p>
+      <iframe src="examples/SideNav.html" title="SideNav example" loading="lazy" style="height:524px"></iframe>
+      <p class="links"><a href="examples/SideNav.html">Open the example</a> · <a href="components/SideNav/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Content</h2>
+    <article class="card">
+      <h3>Avatar</h3>
+      <p>A hand-drawn circle standing in for a person: a head-and-shoulders outline, or initials.</p>
+      <iframe src="examples/Avatar.html" title="Avatar example" loading="lazy" style="height:104px"></iframe>
+      <p class="links"><a href="examples/Avatar.html">Open the example</a> · <a href="components/Avatar/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Details</h3>
+      <p>A record&#x27;s facts as label and value pairs (&quot;Referred by: Dr Patel&quot;).</p>
+      <iframe src="examples/Details.html" title="Details example" loading="lazy" style="height:304px"></iframe>
+      <p class="links"><a href="examples/Details.html">Open the example</a> · <a href="components/Details/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>EmptyState</h3>
+      <p>What a list or area shows when there is nothing in it: an icon, a short title, a sentence on why, and the next step.</p>
+      <iframe src="examples/EmptyState.html" title="EmptyState example" loading="lazy" style="height:354px"></iframe>
+      <p class="links"><a href="examples/EmptyState.html">Open the example</a> · <a href="components/EmptyState/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Icon</h3>
+      <p>A small set of generic pencil icons for the places real products always use one: search fields, notification bells, menus, close buttons, back links.</p>
+      <iframe src="examples/Icon.html" title="Icon example" loading="lazy" style="height:354px"></iframe>
+      <p class="links"><a href="examples/Icon.html">Open the example</a> · <a href="components/Icon/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>ImagePlaceholder</h3>
+      <p>The classic crossed box that stands in for any image, map, chart or video.</p>
+      <iframe src="examples/ImagePlaceholder.html" title="ImagePlaceholder example" loading="lazy" style="height:224px"></iframe>
+      <p class="links"><a href="examples/ImagePlaceholder.html">Open the example</a> · <a href="components/ImagePlaceholder/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Tag</h3>
+      <p>A small sketched label for status or category.</p>
+      <iframe src="examples/Tag.html" title="Tag example" loading="lazy" style="height:104px"></iframe>
+      <p class="links"><a href="examples/Tag.html">Open the example</a> · <a href="components/Tag/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>TextLines</h3>
+      <p>Squiggled lines that stand in for body copy which is not under review.</p>
+      <iframe src="examples/TextLines.html" title="TextLines example" loading="lazy" style="height:174px"></iframe>
+      <p class="links"><a href="examples/TextLines.html">Open the example</a> · <a href="components/TextLines/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Navigation</h2>
+    <article class="card">
+      <h3>Breadcrumbs</h3>
+      <p>A trail showing where a screen sits in the tool, with each level above it as a link.</p>
+      <iframe src="examples/Breadcrumbs.html" title="Breadcrumbs example" loading="lazy" style="height:104px"></iframe>
+      <p class="links"><a href="examples/Breadcrumbs.html">Open the example</a> · <a href="components/Breadcrumbs/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>NavBar</h3>
+      <p>The top bar of an app screen: a placeholder logo and product name, the main sections, and actions on the right.</p>
+      <iframe src="examples/NavBar.html" title="NavBar example" loading="lazy" style="height:134px"></iframe>
+      <p class="links"><a href="examples/NavBar.html">Open the example</a> · <a href="components/NavBar/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Stepper</h3>
+      <p>A connected pencil step bar showing where a person is in a multi-step task inside the product: done (ticked), current (solid) and still to come (outline, dashed line).</p>
+      <iframe src="examples/Stepper.html" title="Stepper example" loading="lazy" style="height:284px"></iframe>
+      <p class="links"><a href="examples/Stepper.html">Open the example</a> · <a href="components/Stepper/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Tabs</h3>
+      <p>Switches between views of the same thing, with a hand-drawn underline on the active tab.</p>
+      <iframe src="examples/Tabs.html" title="Tabs example" loading="lazy" style="height:194px"></iframe>
+      <p class="links"><a href="examples/Tabs.html">Open the example</a> · <a href="components/Tabs/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Overlays</h2>
+    <article class="card">
+      <h3>Dialog</h3>
+      <p>A floating, heavier-stroked box with a flat pencil shadow, for confirmations and short interruptions.</p>
+      <iframe src="examples/Dialog.html" title="Dialog example" loading="lazy" style="height:304px"></iframe>
+      <p class="links"><a href="examples/Dialog.html">Open the example</a> · <a href="components/Dialog/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>SidePanel</h3>
+      <p>A panel that opens beside a list to show or edit one record without leaving the list.</p>
+      <iframe src="examples/SidePanel.html" title="SidePanel example" loading="lazy" style="height:544px"></iframe>
+      <p class="links"><a href="examples/SidePanel.html">Open the example</a> · <a href="components/SidePanel/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Lists</h2>
+    <article class="card">
+      <h3>FilterBar</h3>
+      <p>The row above a list: search, filter buttons, a result count and the list&#x27;s actions. When rows are selected it turns into a bulk-action bar.</p>
+      <iframe src="examples/FilterBar.html" title="FilterBar example" loading="lazy" style="height:194px"></iframe>
+      <p class="links"><a href="examples/FilterBar.html">Open the example</a> · <a href="components/FilterBar/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Pagination</h3>
+      <p>Page controls under a list: &quot;Showing 11–20 of 48&quot; on the left, previous, page numbers and next on the right.</p>
+      <iframe src="examples/Pagination.html" title="Pagination example" loading="lazy" style="height:104px"></iframe>
+      <p class="links"><a href="examples/Pagination.html">Open the example</a> · <a href="components/Pagination/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Table</h3>
+      <p>A pencil box holding rows of records, with optional row selection, sortable columns, a row action menu and paging underneath.</p>
+      <iframe src="examples/Table.html" title="Table example" loading="lazy" style="height:384px"></iframe>
+      <p class="links"><a href="examples/Table.html">Open the example</a> · <a href="components/Table/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <section>
+    <h2>Review</h2>
+    <article class="card">
+      <h3>Annotation</h3>
+      <p>A sticky note in a handwritten face, for the facilitator&#x27;s questions and explanations on top of a screen.</p>
+      <iframe src="examples/Annotation.html" title="Annotation example" loading="lazy" style="height:194px"></iframe>
+      <p class="links"><a href="examples/Annotation.html">Open the example</a> · <a href="components/Annotation/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>Arrow</h3>
+      <p>A hand-drawn arrow for connecting screens in a flow, or pointing an annotation at what it is about.</p>
+      <iframe src="examples/Arrow.html" title="Arrow example" loading="lazy" style="height:174px"></iframe>
+      <p class="links"><a href="examples/Arrow.html">Open the example</a> · <a href="components/Arrow/README.md">How to use it</a></p>
+    </article>
+    <article class="card">
+      <h3>StepMarker</h3>
+      <p>A hand-drawn numbered circle for sequencing a workflow: on screens laid side by side, on parts of a screen, or inside an Annotation.</p>
+      <iframe src="examples/StepMarker.html" title="StepMarker example" loading="lazy" style="height:124px"></iframe>
+      <p class="links"><a href="examples/StepMarker.html">Open the example</a> · <a href="components/StepMarker/README.md">How to use it</a></p>
+    </article>
+  </section>
+  <footer>Crappi was designed by Thom Loveday. MIT licence. Crappi Hand: SIL Open Font License 1.1.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!-- @dsCard group="Content" height=80 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Avatar, { size: 48 }),
+    h(L.Avatar, { size: 48, initials: 'MN' }),
+    h(L.Avatar, { size: 34, initials: 'JL' }),
+    h(L.Avatar, { size: 28 })
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Content" height=200 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.ImagePlaceholder, { width: 260, height: 160, label: 'Clinic photo' }),
+    h(L.ImagePlaceholder, { width: 160, height: 160, label: 'Map' }),
+    h(L.ImagePlaceholder, { width: 120, height: 80 })
+  ));
+</script>
+</body>
+</html>

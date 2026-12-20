@@ -1,0 +1,16 @@
+<!-- @dsCard group="Review" height=170 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Annotation, { n: 1 }, 'Does triage need to happen before this step?'),
+    h(L.Annotation, { tilt: 'right', width: 220 }, 'Real wording from the current paper form'),
+    h(L.Annotation, { tilt: 'none' }, 'Open question: who owns this?')
+  ));
+</script>
+</body>
+</html>

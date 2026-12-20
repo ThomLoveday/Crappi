@@ -1,0 +1,25 @@
+<!doctype html>
+<html data-theme="paper" lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../crappi.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="../components/bundle.js"></script>
+<style>body { margin: 0; background: var(--paper); }</style>
+<meta charset="utf-8"><title>Crappi: FilterBar</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 912, display: 'flex', flexDirection: 'column', gap: 20 } },
+      h(L.FilterBar, { searchPlaceholder: 'Search referrals', searchLabel: 'Search referrals',
+        filters: [{ label: 'Status', value: 'New' }, { label: 'Specialty' }],
+        actions: h(L.Button, { size: 'sm', variant: 'primary', icon: 'plus' }, 'New referral') }),
+      h(L.FilterBar, { selectedCount: 3, bulkActions: [h(L.Button, { key: 'a', size: 'sm' }, 'Assign'), h(L.Button, { key: 't', size: 'sm' }, 'Mark triaged'), h(L.Button, { key: 'x', size: 'sm', icon: 'download' }, 'Export')] }))
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Forms" height=130 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Select, { label: 'Clinic', placeholder: 'Choose a clinic', options: ['Westmead', 'Blacktown', 'Mount Druitt'] }),
+    h(L.Select, { label: 'Urgency', defaultValue: 'Within 30 days', options: ['Within 7 days', 'Within 30 days', 'Routine'], hint: 'As triaged by the referrer' })
+  ));
+</script>
+</body>
+</html>

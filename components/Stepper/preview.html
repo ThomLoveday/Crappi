@@ -1,0 +1,22 @@
+<!-- @dsCard group="Navigation" height=260 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: { width: 560 } },
+      h(L.Stepper, { current: 2, steps: ['Patient details', 'Referral', 'Review', 'Send'] })),
+    h('div', { style: { width: 260 } },
+      h(L.Stepper, { orientation: 'vertical', current: 3, steps: [
+        { label: 'Patient details', hint: 'Mia Nguyen, 34' },
+        { label: 'Referral', hint: 'Cardiology, routine' },
+        { label: 'Review' },
+        { label: 'Send' }
+      ] }))
+  ));
+</script>
+</body>
+</html>

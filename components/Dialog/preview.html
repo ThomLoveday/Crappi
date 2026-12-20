@@ -1,0 +1,15 @@
+<!-- @dsCard group="Overlays" height=280 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="lf-preview"></div>
+<script>
+  var L = window.Crappi, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.Dialog, { title: 'Send this referral?', width: 420, autoFocus: false, onClose: function () {}, actions: [h(L.Button, { key: 'c', variant: 'ghost' }, 'Go back'), h(L.Button, { key: 's', variant: 'primary' }, 'Send referral')] },
+      h('p', { style: { margin: 0 } }, 'Westmead Outpatients will be notified and the patient will get an SMS within the hour.'))
+  ));
+</script>
+</body>
+</html>
